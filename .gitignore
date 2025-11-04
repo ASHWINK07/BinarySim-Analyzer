@@ -1,0 +1,61 @@
+# ------------------------------
+# BinarySim-Analyzer .gitignore
+# ------------------------------
+
+# Compiled binaries
+*.o
+*.out
+*.exe
+*.so
+*.dll
+*.bin
+*.elf
+
+# Compiled test executables (math_ops, sort_util, text_tool)
+maths_ops_*
+sort_util_*
+text_tool_*
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment directories
+venv/
+env/
+.venv/
+ENV/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS / system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.cache
+
+# PDFs, notebooks, or large demo data (keep your report safe)
+# Uncomment below if you don’t want to track large reports
+# *.pdf
+
+# Backup and archive files
+*.zip
+*.tar
+*.gz
+*.7z
